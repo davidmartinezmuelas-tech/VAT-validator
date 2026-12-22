@@ -50,7 +50,6 @@ vat_validator/
 ├── vies_client.py   # Low-level SOAP requests and response parsing
 ├── retry_logic.py   # Retry queue with exponential backoff
 ├── retry_policy.py  # Configurable retry parameters
-├── scheduler.py     # Concurrent worker orchestration
 ├── excel_handler.py # Excel read/write and column detection
 ├── callbacks.py     # UI update callbacks from worker threads
 ├── config.py        # App configuration and defaults
